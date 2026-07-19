@@ -1,37 +1,54 @@
-# AI Automation & Agent Workflow Portfolio
+# Oluwatobiloba Onisemo
 
-Welcome! My name is Oluwatobiloba Onisemo, and this portfolio is a curated collection of AI automation and AI agent workflows I've designed and built with n8n.
+### Operations Leader · AI Automation & Systems Design
 
-I approach automation from an operations leadership seat, and this portfolio contains several projects — each one solving a real business operations problem: lead qualification, customer feedback, KPI reporting, and onboarding accountability. Every project is a fully functional, end-to-end build with its own detailed README covering the problem, architecture, and lessons learned.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=AI+automation+for+business+operations;n8n+%2B+OpenAI+agent+workflows;Lead+qualification+%7C+Ops+digests+%7C+Onboarding+pipelines;Where+operations+leadership+meets+AI" alt="Typing SVG" />
+</p>
 
-## 🛠️ Tech Stack & Skills
+I build AI automation workflows that solve real business operations problems — lead qualification, customer feedback analysis, KPI reporting, and onboarding accountability. I come at automation from an operations leadership seat: 5 years running cross-functional operations means I map the process before I build the workflow.
 
-This portfolio showcases my experience with the following tools and patterns, integrated via n8n:
+🟢 **Open to collaborations, automation projects, and conversations about AI in business operations**
 
-* **Core Automation:** n8n (Workflows, Webhooks, Schedule Triggers, Wait/Escalation Logic, Switch Routing, Loops)
-* **AI & LangChain:** AI Agents, Basic LLM Chain, Summarization Chain, Persistent Memory, Calculator Tool, Text Classification, Sentiment Analysis
-* **AI Models:** OpenAI (GPT-4o, GPT-4o-mini)
-* **Cloud & APIs:** Google Workspace (Sheets, Gmail, Forms), Webhooks, HTTP Request
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:onisemotobiloba@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/oluwatobilobaonisemo)
 
 ---
 
-## 📂 Workflow Showcase
+## 🔧 What I Build
 
-Below is a summary of the projects in this repository. Each one includes a detailed `README.md` in its folder with a full breakdown of the problem it solves, the workflow architecture, and key lessons from the build.
+| **🤖 AI Agent Workflows**<br>Agents that reason over business data — qualifying leads by farm size, crop, and status; analysing weekly KPIs with a Calculator tool for exact variances<br><br>**📊 Reporting Automation**<br>Scheduled leadership digests that pull data, analyse it, and deliver formatted briefs — zero manual reporting | **🔁 Judgement Automation**<br>Sentiment classification, feedback summarisation, and personalised AI-written responses at scale<br><br>**⏱️ Accountability Pipelines**<br>End-to-end onboarding flows with conditional routing, one-click status updates, and escalation loops when humans don't act |
+| --- | --- |
 
-| Workflow | Description & Key Features | Core Technologies |
-| :--- | :--- | :--- |
-| **[Smart Farmer Lead Qualifier](https://github.com/Ajike-sudo/AI-AUTOMATION-PROJECTS/tree/main/Lead%20Qualifier)** | An AI Agent that reasons over farmer registrations — farm size, crop type, location, status — assigns Hot/Warm/Cold tiers, and routes each differently: instant outreach, follow-up log, or archive. | `AI Agent`, `OpenAI`, `Google Sheets`, `Gmail`, `Switch Routing` |
-| **[Weekly Ops Digest — AI Agent](https://github.com/Ajike-sudo/AI-AUTOMATION-PROJECTS/tree/main/weekly_ops_digest%28RCN%29)** | Runs every Monday at 7AM, pulls weekly KPIs, computes exact week-on-week variances with a Calculator tool, and emails leadership a formatted HTML digest — zero manual reporting. | `AI Agent`, `Memory`, `Calculator Tool`, `Google Sheets`, `Gmail` |
-| **[Outgrower Onboarding Pipeline](https://github.com/Ajike-sudo/AI-AUTOMATION-PROJECTS/tree/main/outgrower-onboarding)** | End-to-end onboarding from form submission: automatic manager assignment by location, welcome emails, one-click status updates via webhook, and a 48-hour escalation loop if no manager action. | `Google Forms`, `Webhooks`, `Wait Node`, `Gmail`, `Conditional Logic` |
-| **[Auto Reply Generator](https://github.com/Ajike-sudo/AI-AUTOMATION-PROJECTS/tree/main/Auto-reply-generator)** | Detects low-rating customer complaints and sends each customer a unique, personalised apology email — no templates, no manual drafting. | `Basic LLM Chain`, `OpenAI`, `Google Sheets`, `Gmail` |
-| **[Customer Feedback Analyser](https://github.com/Ajike-sudo/AI-AUTOMATION-PROJECTS/tree/main/Customer_Feedback_Analyzer)** | Reads customer feedback at scale, classifies sentiment and category with AI, and writes structured results back to the sheet automatically. | `Basic LLM Chain`, `OpenAI`, `Google Sheets` |
-| **[Menu Review Summariser](https://github.com/Ajike-sudo/AI-AUTOMATION-PROJECTS/tree/main/Menu%20Review%20Summariser)** | Groups scattered reviews by menu item and produces a one-paragraph intelligence brief per dish — praise, complaints, and one kitchen recommendation. Same pattern transfers to bank complaints, patient feedback, and employee surveys. | `Summarization Chain`, `OpenAI`, `Google Sheets` |
-| **[Weekly Ops Digest — v1](https://github.com/Ajike-sudo/AI-AUTOMATION-PROJECTS/tree/main/weekly-ops-digest)** | The first version of the ops digest, built with a direct OpenAI API call before rebuilding it as an AI agent — kept here to show the architectural progression. | `HTTP Request`, `OpenAI API`, `Google Sheets`, `Gmail` |
+---
 
-## 💬 Let's Connect!
+## 🚀 Featured Projects
 
-I'm building at the intersection of operational leadership and AI automation. If you'd like to discuss my work, potential collaborations, or opportunities, feel free to reach out.
+**⚡ [AI Automation Projects](https://github.com/Ajike-sudo/AI-AUTOMATION-PROJECTS)** — my full portfolio of end-to-end automation builds, each documented with the problem, architecture, and lessons learned.
 
-* **LinkedIn:** https://www.linkedin.com/in/oluwatobilobaonisemo
-* **Email:** onisemotobiloba@gmail.com
+- 🎯 **[Smart Farmer Lead Qualifier](https://github.com/Ajike-sudo/AI-AUTOMATION-PROJECTS/tree/main/Lead%20Qualifier)** — AI Agent tiers registrations Hot/Warm/Cold and routes each differently: instant outreach, follow-up log, or archive. `AI Agent` `Switch Routing` `Gmail`
+- 📊 **[Weekly Ops Digest — AI Agent](https://github.com/Ajike-sudo/AI-AUTOMATION-PROJECTS/tree/main/weekly_ops_digest%28RCN%29)** — Monday 7AM leadership brief with persistent memory and a Calculator tool for exact week-on-week variances. `AI Agent` `Memory` `Calculator Tool`
+- ⏱️ **[Outgrower Onboarding Pipeline](https://github.com/Ajike-sudo/AI-AUTOMATION-PROJECTS/tree/main/outgrower-onboarding)** — form-to-active onboarding with automatic manager assignment and a 48-hour escalation loop. `Webhooks` `Wait Node` `Conditional Logic`
+
+---
+
+## 🛠️ Tech Stack
+
+**Automation & AI**
+
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain_(via_n8n)-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) ![Make](https://img.shields.io/badge/Make-6D00CC?style=for-the-badge&logoColor=white) ![Zapier](https://img.shields.io/badge/Zapier-FF4F00?style=for-the-badge&logo=zapier&logoColor=white)
+
+**Google Workspace & APIs**
+
+![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white) ![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white) ![Google Forms](https://img.shields.io/badge/Google_Forms-7248B9?style=for-the-badge&logo=googleforms&logoColor=white) ![Webhooks](https://img.shields.io/badge/Webhooks-2088FF?style=for-the-badge&logoColor=white)
+
+**Ops & Business Systems**
+
+![Airtable](https://img.shields.io/badge/Airtable-18BFFF?style=for-the-badge&logo=airtable&logoColor=white) ![ClickUp](https://img.shields.io/badge/ClickUp-7B68EE?style=for-the-badge&logo=clickup&logoColor=white) ![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=for-the-badge&logo=hubspot&logoColor=white) ![Looker Studio](https://img.shields.io/badge/Looker_Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white) ![QuickBooks](https://img.shields.io/badge/QuickBooks-2CA01C?style=for-the-badge&logo=quickbooks&logoColor=white)
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Ajike-sudo&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak" />
+</p>
